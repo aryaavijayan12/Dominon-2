@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOMINION — Rise of Nations</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="setup" class="screen">
+  <div class="setup-card">
+    <div class="title">♛ DOMINION</div><div class="subtitle">RISE OF NATIONS</div>
+    <h2>Build. Trade. Conquer. Survive.</h2>
+    <label>Number of players</label>
+    <select id="playerCount"><option>2</option><option>3</option><option selected>4</option><option>5</option></select>
+    <div id="nameFields"></div>
+    <button id="startBtn" class="primary">START CAMPAIGN</button>
+    <p class="note">Pass-and-play on one device. No internet, account, server, or Firebase required.</p>
+  </div>
+</div>
+
+<div id="game" class="hidden">
+<header class="topbar">
+  <div><div class="title small-title">♛ DOMINION</div><div class="subtitle">RISE OF NATIONS</div></div>
+  <div class="status"><span>ROUND <b id="round">1</b>/12</span><span>TURN <b id="turnName">—</b></span><span>PHASE <b id="phase">SETUP</b></span></div>
+  <button id="rulesBtn">RULES</button>
+</header>
+<main class="main">
+<aside class="panel left"><h3>NATIONS</h3><div id="players"></div><h3>EVENT LOG</h3><div id="log"></div></aside>
+<section class="board-wrap"><div class="map-title">THE WORLD MAP</div><div id="map"></div></section>
+<aside class="panel right"><h3>YOUR NATION</h3><div id="resources"></div><h3>ACTIONS</h3><div id="actions"></div><div id="help"></div></aside>
+</main>
+<footer class="footer">
+  <div class="panel"><h3>STARTING AREA</h3><div id="areas"></div></div>
+  <div class="panel"><h3>SECRET MISSION</h3><div id="mission"></div></div>
+  <div class="panel"><h3>ROUND TRACK</h3><div id="roundTrack"></div></div>
+</footer>
+</div>
+
+<div id="modalBg"><div id="modal"></div></div>
+<script src="app.js"></script>
+</body></html>
